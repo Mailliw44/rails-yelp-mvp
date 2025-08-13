@@ -1,0 +1,12 @@
+<% content_for :name, "New restaurant" %>
+<h1>New restaurant</h1>
+
+<div class="container">
+  <%= render "shared/form", restaurant: @restaurant %>
+
+</div>
+
+<br>
+
+<div>
+  <%= link_to "Back to restaurants", restaurants_path %>
